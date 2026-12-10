@@ -1,0 +1,7 @@
+Hottest: Kohgiluyeh and Boyer-Ahmad - 30.1C
+Coldest: Razavi Khorasan - 12.8C
+Most Humid: Chaharmahal and Bakhtiari - 79%
+Least Humid: Yazd - 23%
+Most UV: Kohgiluyeh and Boyer-Ahmad - 9.2
+Earliest Sunrise: Sistan and Baluchestan - 05:46 AM
+Latest Sunset: East Azerbaijan - 05:37 PM

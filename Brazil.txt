@@ -1,0 +1,7 @@
+Hottest: Roraima - 37.1C
+Coldest: Espírito Santo - 15.9C
+Most Humid: Pará - 92%
+Least Humid: Roraima - 50%
+Most UV: Goiás - 14.4
+Earliest Sunrise: Mato Grosso do Sul - 04:49 AM
+Latest Sunset: Bahia - 07:59 PM

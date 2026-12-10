@@ -1,0 +1,7 @@
+Hottest: Jeju - 29.7C
+Coldest: South Chungcheong - 7.1C
+Most Humid: Gwangju - 98%
+Least Humid: Jeju - 42%
+Most UV: Jeju - 7.3
+Earliest Sunrise: Jeju - 06:39 AM
+Latest Sunset: Jeju - 05:56 PM

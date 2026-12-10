@@ -1,0 +1,7 @@
+Hottest: Aswan - 31.4C
+Coldest: Minya - 4.1C
+Most Humid: South Sinai - 96%
+Least Humid: Qena - 28%
+Most UV: New Valley - 10.6
+Earliest Sunrise: Aswan - 06:02 AM
+Latest Sunset: New Valley - 08:09 PM

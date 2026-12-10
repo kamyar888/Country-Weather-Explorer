@@ -1,0 +1,7 @@
+Hottest: Los Ríos - 30.0C
+Coldest: La Araucanía - 6.7C
+Most Humid: Los Ríos - 91%
+Least Humid: Atacama - 33%
+Most UV: Atacama - 14.8
+Earliest Sunrise: Magallanes y de la Antártica Chilena - 05:36 AM
+Latest Sunset: Magallanes y de la Antártica Chilena - 09:19 PM

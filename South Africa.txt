@@ -1,0 +1,7 @@
+Hottest: Limpopo - 37.5C
+Coldest: Eastern Cape - 18.6C
+Most Humid: Mpumalanga - 92%
+Least Humid: Gauteng - 43%
+Most UV: Gauteng - 12.9
+Earliest Sunrise: KwaZulu-Natal - 04:52 AM
+Latest Sunset: Western Cape - 07:26 PM

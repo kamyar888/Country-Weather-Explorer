@@ -1,0 +1,7 @@
+Hottest: Western Australia - 38.9C
+Coldest: South Australia - 18.7C
+Most Humid: New South Wales - 79%
+Least Humid: Western Australia - 34%
+Most UV: Queensland - 13.5
+Earliest Sunrise: Western Australia - 05:13 AM
+Latest Sunset: Tasmania - 08:12 PM

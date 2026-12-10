@@ -1,0 +1,7 @@
+Hottest: Hainan - 28.6C
+Coldest: Xinjiang - 1.4C
+Most Humid: Zhejiang - 95%
+Least Humid: Qinghai - 39%
+Most UV: Yunnan - 7.1
+Earliest Sunrise: Taiwan - 06:12 AM
+Latest Sunset: Yunnan - 06:29 PM

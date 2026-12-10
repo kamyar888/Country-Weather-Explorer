@@ -1,0 +1,7 @@
+Hottest: Baja California - 33.0C
+Coldest: Durango - 17.5C
+Most Humid: Durango - 92%
+Least Humid: Yucatán - 42%
+Most UV: San Luis Potosí - 12.4
+Earliest Sunrise: Estado de México - 06:08 AM
+Latest Sunset: San Luis Potosí - 08:04 PM

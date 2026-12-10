@@ -1,0 +1,7 @@
+Hottest: Halland - 20.8C
+Coldest: Jämtland - -2.4C
+Most Humid: Skåne - 98%
+Least Humid: Halland - 56%
+Most UV: Halland - 5.7
+Earliest Sunrise: Halland - 06:38 AM
+Latest Sunset: Halland - 05:31 PM

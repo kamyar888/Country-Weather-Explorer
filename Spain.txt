@@ -1,0 +1,7 @@
+Hottest: Castellón - 34.2C
+Coldest: Toledo - 6.4C
+Most Humid: Cantabria - 94%
+Least Humid: Andalusia - 26%
+Most UV: Castellón - 13.5
+Earliest Sunrise: Andalusia - 05:20 AM
+Latest Sunset: Canary Islands - 08:09 PM

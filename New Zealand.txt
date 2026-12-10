@@ -1,0 +1,7 @@
+Hottest: Hawke's Bay - 32.8C
+Coldest: Chatham Islands - 5.8C
+Most Humid: Otago - 83%
+Least Humid: Southland - 57%
+Most UV: West Coast - 12.4
+Earliest Sunrise: Bay of Plenty - 05:40 AM
+Latest Sunset: Tasman - 08:24 PM

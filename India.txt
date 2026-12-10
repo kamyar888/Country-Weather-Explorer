@@ -1,0 +1,7 @@
+Hottest: Goa - 33.7C
+Coldest: Kerala - -0.4C
+Most Humid: Kerala - 90%
+Least Humid: Ladakh - 43%
+Most UV: Tamil Nadu - 9.0
+Earliest Sunrise: Andaman and Nicobar Islands - 05:16 AM
+Latest Sunset: Lakshadweep - 06:13 PM

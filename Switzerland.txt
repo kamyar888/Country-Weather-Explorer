@@ -1,0 +1,7 @@
+Hottest: Uri - 30.7C
+Coldest: Appenzell Ausserrhoden - 4.9C
+Most Humid: Jura - 89%
+Least Humid: Zug - 48%
+Most UV: Ticino - 12.3
+Earliest Sunrise: Uri - 05:42 AM
+Latest Sunset: Ticino - 07:51 PM

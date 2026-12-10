@@ -1,0 +1,7 @@
+Hottest: Central Greece - 23.8C
+Coldest: Epirus - 17.2C
+Most Humid: Epirus - 92%
+Least Humid: Crete - 58%
+Most UV: Peloponnese - 2.9
+Earliest Sunrise: Crete - 06:54 AM
+Latest Sunset: Ionian Islands - 05:25 PM

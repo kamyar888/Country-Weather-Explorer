@@ -1,0 +1,7 @@
+Hottest: Alberta - 21.4C
+Coldest: Northwest Territories - -15.8C
+Most Humid: Newfoundland and Labrador - 93%
+Least Humid: Manitoba - 61%
+Most UV: Alberta - 10.5
+Earliest Sunrise: Alberta - 06:10 AM
+Latest Sunset: Nunavut - Polar Night

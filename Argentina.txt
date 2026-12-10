@@ -1,0 +1,7 @@
+Hottest: Formosa - 35.7C
+Coldest: Tierra del Fuego - 8.7C
+Most Humid: Chaco - 89%
+Least Humid: Chubut - 25%
+Most UV: San Juan - 12.6
+Earliest Sunrise: Tierra del Fuego - 05:19 AM
+Latest Sunset: Tierra del Fuego - 09:17 PM

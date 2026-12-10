@@ -1,0 +1,7 @@
+Hottest: Granma - 28.7C
+Coldest: Villa Clara - 25.1C
+Most Humid: Las Tunas - 93%
+Least Humid: Pinar del Río - 69%
+Most UV: Granma - 8.0
+Earliest Sunrise: Guantánamo - 07:09 AM
+Latest Sunset: Pinar del Río - 06:49 PM

@@ -1,0 +1,7 @@
+Hottest: Lower Saxony - 30.0C
+Coldest: Baden-Württemberg - 4.9C
+Most Humid: Baden-Württemberg - 90%
+Least Humid: Rhineland-Palatinate - 65%
+Most UV: Bavaria - 10.3
+Earliest Sunrise: Bavaria - 05:40 AM
+Latest Sunset: Bavaria - 05:36 PM

@@ -1,0 +1,27 @@
+Iran : IR
+China : CN
+India : IN
+South Korea : KR
+Vietnam : VN
+Saudi Arabia : SA
+Germany : DE
+Spain : ES
+Poland : PL
+Sweden : SE
+Norway : NO
+Greece : GR
+Switzerland : CH
+Canada : CA
+Mexico : MX
+Cuba : CU
+Brazil : BR
+Argentina : AR
+Chile : CL
+Peru : PE
+South Africa : ZA
+Egypt : EG
+Kenya : KE
+Ethiopia : ET
+Australia : AU
+New Zealand : NZ
+Fiji : FJ

@@ -1,0 +1,7 @@
+Hottest: Jan Mayen - 20.2C
+Coldest: Svalbard - -11.0C
+Most Humid: Jan Mayen - 96%
+Least Humid: Nordland - 70%
+Most UV: Jan Mayen - 1.2
+Earliest Sunrise: Jan Mayen - 06:19 AM
+Latest Sunset: Svalbard - Polar Night

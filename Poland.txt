@@ -1,0 +1,7 @@
+Hottest: Holy Cross - 36.2C
+Coldest: Greater Poland - 3.7C
+Most Humid: Greater Poland - 94%
+Least Humid: Holy Cross - 34%
+Most UV: Holy Cross - 13.8
+Earliest Sunrise: Lesser Poland - 05:34 AM
+Latest Sunset: Holy Cross - 07:07 PM
